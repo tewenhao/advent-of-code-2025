@@ -1,3 +1,7 @@
+"""
+idea: just brute force and check the neighbour of each paper roll
+"""
+
 def accessible(matrix, x, y):
     y_bound = len(matrix)
     x_bound = len(matrix[0])

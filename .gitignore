@@ -205,3 +205,6 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Puzzle inputs. Advent of Code asks people not to share them.
+day*/day*input*.txt
